@@ -191,3 +191,42 @@ date,query,tier,total_count,fetched,authenticated
 2026-12-04,"""plant-microbe"" OR ""plant microbe interaction""",2,32,32,True
 2026-12-04,endophyte genome,2,6,6,True
 2026-12-04,"""secondary metabolite"" biosynthetic gene cluster bacteria plant",3,0,0,True
+2026-12-11,"microalgae ""machine learning""",1,6,6,True
+2026-12-11,"microalgae ""deep learning""",1,8,8,True
+2026-12-11,photobioreactor,1,96,96,True
+2026-12-11,topic:microalgae,1,35,35,True
+2026-12-11,algae growth model,1,13,13,True
+2026-12-11,"wastewater ""machine learning""",1,66,66,True
+2026-12-11,"wastewater ""deep learning""",1,8,8,True
+2026-12-11,"wastewater ""digital twin""",1,17,17,True
+2026-12-11,"wastewater ""soft sensor""",1,9,9,True
+2026-12-11,WWTP prediction,1,17,17,True
+2026-12-11,"bioreactor ""reinforcement learning""",1,5,5,True
+2026-12-11,"""activated sludge"" model",2,28,28,True
+2026-12-11,BSM1 benchmark simulation,2,1,1,True
+2026-12-11,"""membrane bioreactor""",2,13,13,True
+2026-12-11,"""anaerobic digestion"" model",2,48,48,True
+2026-12-11,topic:wastewater,2,107,107,True
+2026-12-11,"""water quality"" prediction lstm",2,52,52,True
+2026-12-11,"""PFAS"" water",2,102,102,True
+2026-12-11,perfluoroalkyl,2,7,7,True
+2026-12-11,"""carbon capture"" algae",2,8,8,True
+2026-12-11,wastewater metagenomics,2,78,78,True
+2026-12-11,"""environmental metagenomics"" pipeline",3,8,8,True
+2026-12-11,eDNA metabarcoding,3,279,200,True
+2026-12-11,"""harmful algal bloom"" prediction",3,22,22,True
+2026-12-11,phytoplankton classification,3,21,21,True
+2026-12-11,"""plant growth promoting"" bacteria",2,9,9,True
+2026-12-11,PGPR,2,477,200,True
+2026-12-11,rhizosphere microbiome,2,73,73,True
+2026-12-11,"plant microbiome ""machine learning""",1,2,2,True
+2026-12-11,"rhizosphere ""machine learning""",1,2,2,True
+2026-12-11,"""volatile organic compounds"" microbial",2,2,2,True
+2026-12-11,"mVOC OR ""microbial volatiles""",2,52,52,True
+2026-12-11,GC-MS volatilome,2,1,1,True
+2026-12-11,"VOC ""machine learning"" GC-MS",1,2,2,True
+2026-12-11,biostimulant,2,39,39,True
+2026-12-11,"plant phenotyping ""deep learning"" stress",1,1,1,True
+2026-12-11,"""plant-microbe"" OR ""plant microbe interaction""",2,32,32,True
+2026-12-11,endophyte genome,2,6,6,True
+2026-12-11,"""secondary metabolite"" biosynthetic gene cluster bacteria plant",3,0,0,True
